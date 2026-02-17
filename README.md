@@ -18,7 +18,7 @@ This is a real-time Command Line Interface (CLI) tool that fetches live weather 
 
 Before running the application, you need to set up your API credentials:
 
-**Get an API Key:** Register for a free account at [OpenWeatherMap](https://openweathermap.org/api) and generate an API key.
+**Get an API Key:** Register for a free account at [OpenWeatherMap](https://openweathermap.org/api) and generate an API key.     
 **Add your key to the main.py in this line:**
 
 ```python
